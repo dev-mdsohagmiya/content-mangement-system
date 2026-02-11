@@ -62,7 +62,7 @@ Used when removing dynamic items (like a card or an FAQ item).
 
 ---
 
-### 4. Media Upload
+### 4. Media Upload (We can already this you can ignore right now)
 Used for uploading images or files.
 
 *   **Endpoint:** `POST /media/upload`
